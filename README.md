@@ -1,6 +1,6 @@
 ## Sleep as a Mediator between Social Media Use and Academic Performance
 
-This repository explores how sleep quality and duration act as a key mechanism linking social media usage patterns to academic outcomes in young adults. By examining behavioral, physiological, and self-reported metrics, this project quantifies the indirect impacts of late-night screen time on academic metrics.
+This research study explores how sleep quality and duration act as a key mechanism linking social media usage patterns to academic outcomes in young adults. By examining behavioral, physiological, and self-reported metrics, this project quantifies the indirect impacts of late-night screen time on academic metrics.
 
 ### Project Overview
 * Core Research Question: Does sleep disruption mediate the relationship between daily social media exposure and academic performance among young adults aged 18–24?
